@@ -1,0 +1,8 @@
+body{font-family:Arial,sans-serif;margin:0;background:#141828;color:#eee;transition:.3s}
+body.light{background:#f4f4f4;color:#222}body.neon{background:#000;color:#0ff}
+header{background:#0a7;padding:1rem;text-align:center}header h1{margin:0 0 .5rem}
+nav a{color:#fff;margin:0 .6rem;text-decoration:none;font-weight:bold}nav a:hover{text-decoration:underline}
+main{max-width:800px;margin:2rem auto;padding:0 1rem}img{max-width:100%;border-radius:8px}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #888;padding:8px;text-align:left}th{background:#0a7;color:#fff}
+a{color:#fa0}button{background:#0a7;color:#fff;border:0;padding:8px 16px;border-radius:4px;cursor:pointer}
+input,select,textarea{margin:4px}footer{text-align:center;padding:1rem;opacity:.7}
